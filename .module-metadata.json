@@ -1,0 +1,13 @@
+{
+  "name": "notification-module",
+  "version": "0.1.0",
+  "description": "Notification service (Email, SMS, Push)",
+  "type": "library",
+  "language": "go",
+  "category": "backend",
+  "maintainers": [{"name": "Modsynth Team"}],
+  "repository": {"type": "git", "url": "https://github.com/modsynth/notification-module.git"},
+  "techStack": ["Go", "SMTP", "Twilio", "FCM"],
+  "features": ["Email notifications", "SMS notifications", "Push notifications"],
+  "tags": ["notification", "email", "sms", "push"]
+}
